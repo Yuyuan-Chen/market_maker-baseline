@@ -1,0 +1,16 @@
+data:
+  orderbook_path: data/raw_l2_sample.parquet
+  trades_path: data/raw_trade_sample.csv
+  timestamp_col: timestamp
+
+baseline:
+  symbol: BTC-USDT-SWAP
+  quote_size: 1.0
+  latency_ms: 100
+  expiry_ms: 5000
+  tick_size: 0.1
+  max_rows: 10000
+
+output:
+  orders_path: artifacts/baseline_orders.csv
+  explanations_path: artifacts/order_explanations.csv

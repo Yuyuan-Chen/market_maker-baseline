@@ -1,0 +1,20 @@
+{
+  "best_mode": "V2.7_L050_P25_Target520",
+  "test_days": 24,
+  "date_min": "2026-01-08",
+  "date_max": "2026-01-31",
+  "final_equity": 8348.787310001164,
+  "total_turnover_x": 551.4727462000001,
+  "total_filled": 6893,
+  "max_drawdown_abs": 17515.786077499266,
+  "max_drawdown_signed": -17515.786077499266,
+  "mean_daily_equity": 347.86613791671516,
+  "std_daily_equity": 3212.0911844251814,
+  "sharpe_daily_annualized": 2.0690487447727848,
+  "calmar": 0.4766435986978623,
+  "zero_fill_days": 1,
+  "daily_target_hit_days": 21,
+  "turnover_pass": true,
+  "profit_pass": true,
+  "final_pass": true
+}

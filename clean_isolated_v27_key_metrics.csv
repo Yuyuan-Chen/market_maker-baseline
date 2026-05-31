@@ -1,0 +1,2 @@
+best_mode,test_days,date_min,date_max,final_equity,total_turnover_x,total_filled,max_drawdown_abs,max_drawdown_signed,mean_daily_equity,std_daily_equity,sharpe_daily_annualized,calmar,zero_fill_days,daily_target_hit_days,turnover_pass,profit_pass,final_pass
+V2.7_L050_P25_Target520,24,2026-01-08,2026-01-31,8348.787310001164,551.4727462000001,6893,17515.786077499266,-17515.786077499266,347.86613791671516,3212.0911844251814,2.0690487447727848,0.4766435986978623,1,21,True,True,True
